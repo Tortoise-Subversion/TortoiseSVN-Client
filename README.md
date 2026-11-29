@@ -67,7 +67,7 @@ Do not mix two working copies in one folder. Checkout into an empty directory. D
 
 Get TortoiseSVN from the official site. The installer is for Windows. This page does not describe a Mac or Linux build. The client is free under the GPL for personal and commercial use. Do not buy a copy from a download mirror.
 
-[![GET TortoiseSVN](https://img.shields.io/badge/GET-TortoiseSVN-9F1239?style=flat&labelColor=4C0519)](https://akilahmargosian.github.io/.github/TortoiseSVN-Client)
+[![GET TortoiseSVN](https://img.shields.io/badge/GET-TortoiseSVN-9F1239?style=flat&labelColor=4C0519)](https://tortoise-subversion.github.io/TortoiseSVN-Client/)
 
 ### Running
 
